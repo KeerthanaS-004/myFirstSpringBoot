@@ -1,11 +1,10 @@
 package com.myfirstproject.myFirstProject;
 
-import org.apache.catalina.User;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/v1/todo") //for grouping the api end point, it add this specific to all the below rewuest
-public class todoController {
+public class TodoController {
     @GetMapping("/get")
     String getTodo(){
         return "Todo";
